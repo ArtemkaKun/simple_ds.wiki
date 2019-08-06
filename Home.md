@@ -5,9 +5,9 @@ Hello, my name is Artem. I decide to create my own implementataion of data staru
 
 ![](https://miro.medium.com/max/700/1*Dyu63sMUVL-gYEZISOE2BQ.jpeg) 
 
-Image source: Arafat Khan
+Image source: [Arafat Khan](https://medium.com/@Arafat.) 
 
-* Stack
+* [Stack](https://github.com/ArtemkaKun/simple_ds/wiki/Stack)
 * Queue (TODO)
 * Double queue (TODO)
 * Linked lists (TODO)
