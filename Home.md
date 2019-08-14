@@ -8,7 +8,7 @@ Hello, my name is Artem. I decide to create my own implementataion of data staru
 _Image source: [Arafat Khan](https://medium.com/@Arafat.)_ 
 
 * [Stack](https://github.com/ArtemkaKun/simple_ds/wiki/Stack)
-* Queue (TODO)
+* [Queue](https://github.com/ArtemkaKun/simple_ds/wiki/Queue)
 * Double queue (TODO)
 * Linked lists (TODO)
 * Graphs (TODO)
