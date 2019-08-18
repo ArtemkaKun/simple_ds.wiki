@@ -1,4 +1,4 @@
-![stack-image](https://habrastorage.org/webt/vu/pp/hs/vupphsidgppdcjzld_h6haiohv8.jpeg)
+![queue-image](https://habrastorage.org/webt/vs/vz/d-/vsvzd-nhfbt8lgqygo_n6kevota.jpeg)
 
 _Image source - [Основные структуры данных. Матчасть. Азы](https://habr.com/ru/post/422259/)_
 
