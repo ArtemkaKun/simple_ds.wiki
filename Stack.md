@@ -2,7 +2,7 @@
 
 _Image source - [Основные структуры данных. Матчасть. Азы](https://habr.com/ru/post/422259/)_
 
-For stack I used List type from System.Collections.Generic. What Stack class can do?
+For stack, I used List type from System.Collections.Generic. What Stack class can do?
 
 * int Size() - return size of a stack
 
@@ -27,7 +27,7 @@ public bool isEmpty()
             }
         }
 ```
-* T Peek() - return top element of a stack without remowing it
+* T Peek() - return top element of a stack without removing it
 ```c#
 public T Peek()
         {
@@ -49,7 +49,7 @@ public void Push(T new_item)
             stack_data.Add(new_item);
         }
 ```
-* T Pop() - return top element of a stack and remowe it
+* T Pop() - return top element of a stack and remove it
 ```c#
 public T Pop()
         {
