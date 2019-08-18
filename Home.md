@@ -10,7 +10,7 @@ _Image source: [Arafat Khan](https://medium.com/@Arafat.)_
 * [Stack](https://github.com/ArtemkaKun/simple_ds/wiki/Stack)
 * [Queue](https://github.com/ArtemkaKun/simple_ds/wiki/Queue)
 * [Linked lists](https://github.com/ArtemkaKun/simple_ds/wiki/Linked-List)
-* Double linked list
+* [Double linked list](https://github.com/ArtemkaKun/simple_ds/wiki/Double-linked-list)
 * Graphs (TODO)
 * Trees (TODO)
 * Prefix trees (TODO)
