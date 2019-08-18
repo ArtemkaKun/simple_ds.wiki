@@ -1,4 +1,4 @@
-If you have questions for my - please feel free to write my anytime!
+If you have questions for me - please feel free to write me anytime!
 
 E-mail: zumikq78@gmail.com
 
