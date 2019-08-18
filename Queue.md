@@ -2,7 +2,7 @@
 
 _Image source - [Основные структуры данных. Матчасть. Азы](https://habr.com/ru/post/422259/)_
 
-For queue I used List type from System.Collections.Generic. What Queue class can do?
+For queue, I used List type from System.Collections.Generic. What Queue class can do?
 
 * int Size() - return size of a queue
 
@@ -29,7 +29,7 @@ For queue I used List type from System.Collections.Generic. What Queue class can
         }
 ```
 
-* T Top() - return top element of a queue without remowing it
+* T Top() - return top element of a queue without removing it
 
 ```c#
         public T Top()
@@ -45,7 +45,7 @@ For queue I used List type from System.Collections.Generic. What Queue class can
         }
 ```
 
-* void Enqueue(T new_item) - add new item on the end of a queue
+* void Enqueue(T new_item) - add a new item on the end of a queue
 
 ```c#
         public void Enqueue(T new_item)
@@ -55,7 +55,7 @@ For queue I used List type from System.Collections.Generic. What Queue class can
         }
 ```
 
-* T Dequeue() - return top element of a queue and remowe it
+* T Dequeue() - return top element of a queue and remove it
 
 ```c#
         public T Dequeue()
@@ -137,7 +137,7 @@ For queue I used List type from System.Collections.Generic. What Queue class can
         }
 ```
 
-* void Sort() - sort values in this queue (bubble sort) TODO(another alghorithm of sorting)!
+* void Sort() - sort values in this queue (bubble sort) TODO(another algorithm of sorting)!
 
 ```c#
         public void Sort()
